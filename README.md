@@ -1,5 +1,45 @@
 # selim_vuraloglu_YODA_OTONOM_YAZILIM
 
+# 1. Git ve GitHub Kullanımına Giriş​ terimleri açıklama
+
+Repository (Depo)
+Projenin tüm dosyalarının ve bu dosyalar üzerinde en baştan beri yapılan değişikliklerin tutulduğu ana klasördür.
+
+
+Stage (Hazırlık Alanı)
+Dosyalarda yaptığımız değişiklikleri kalıcı olarak kaydetmeden önce topladığımız bir bekleme alanı gibi düşünebiliriz.
+
+
+
+Commit (Kayıt Noktası)
+Stage alanına aldığımız değişikliklerin o anki halini bir etiket ve açıklama mesajıyla proje geçmişine kalıcı olarak sabitleeme işlemidir.
+
+
+
+Branch (Dal)
+Ana projedeki düzgün çalışan kodları riske atmadan, kenarda yeni bir özellik denemek veya hata düzeltmek için açtığımız bağımsız çalışma alanıdır.
+
+
+Merge (Birleştirme)
+Farklı bir branch üzerinde geliştirdiğimiz ve artık çalıştığından emin olduğumuz kodları tekrar ana dala (main) dahil etme işlemidir.
+
+
+Pull (Çekme)
+GitHub üzerindeki uzak depoda yapılan güncel değişiklikleri veya takım arkadaşlarımızın eklediği yeni kodları kendi bilgisayarımıza indirme işlemidir
+
+
+Push (Gönderme)
+Bilgisayarımızdaki yerel depoda aldığımız commit'leri GitHub üzerindeki uzak depoya yükleme işlemidir.
+
+
+
+Pull (Çekme)
+GitHub üzerindeki uzak depoda yapılan güncel değişiklikleri veya takım arkadaşlarımızın eklediği yeni kodları kendi bilgisayarımıza indirme işlemidir
+
+
+
+
+
 # 1.Aşama Terminal Çıktısı
 
 selim-vuraloglu@selim-vuraloglu-OMEN-Gaming-Laptop-17-db1xxx:~/selim_vuraloglu_YODA_OTONOM_YAZILIM$ git init
@@ -22,7 +62,7 @@ git commit -m "makshiz.py dosyasi eklnedi"
 On branch master
 
 No commits yet
-
+t pull origin main komutuyla bilgisayarımdaki dosyaları en son hale eşitledim.
 Untracked files:
   (use "git add <file>..." to include in what will be committed)
 	makshiz.py
@@ -40,10 +80,10 @@ Switched to a new branch 'branch1'
 selim-vuraloglu@selim-vuraloglu-OMEN-Gaming-Laptop-17-db1xxx:~/selim_vuraloglu_YODA_OTONOM_YAZILIM$ git checkout main
 git merge branch1
 Switched to branch 'main'
-Already up to date.
+Already up to date.t pull origin main komutuyla bilgisayarımdaki dosyaları en son hale eşitledim.
 
 selim-vuraloglu@selim-vuraloglu-OMEN-Gaming-Laptop-17-db1xxx:~/selim_vuraloglu_YODA_OTONOM_YAZILIM$ git log --oneline --graph --all
-* 73c5309 (HEAD -> main, branch1) makshiz.py dosyasi eklnedi
+* 73c5309 (HEAD -> main, branch1)t pull origin main komutuyla bilgisayarımdaki dosyaları en son hale eşitledim. makshiz.py dosyasi eklnedi
 selim-vuraloglu@selim-vuraloglu-OMEN-Gaming-Laptop-17-db1xxx:~/selim_vuraloglu_YODA_OTONOM_YAZILIM$ git remote -v
 origin	https://github.com/selimvurlogluu/selim_vuraloglu_YODA_OTONOM_YAZILIM.git (fetch)
 origin	https://github.com/selimvurlogluu/selim_vuraloglu_YODA_OTONOM_YAZILIM.git (push)
@@ -74,7 +114,7 @@ Git: Bilgisayarınızda yerel (local) olarak çalışan, dosyaların geçmişini
 GitHub: Git ile yönetilen depoları (repository) bulut ortamında barındıran, ekip arkadaşlarının kodlarını birleştirmesini ve yönetmesini sağlayan web tabanlı bir platformdur
 .
 c.ekip çalışmasına katkıları
-
+t pull origin main komutuyla bilgisayarımdaki dosyaları en son hale eşitledim.
 Her ekip üyesi main dalındaki çalışan kodu bozmadan kendi dalında  bağımsız olarak geliştirme yapar
 .
 Ana koda ekleme yapmadan önce diğer ekip üyelerinn konrtol etmesini sağlar.
@@ -83,7 +123,7 @@ Ana koda ekleme yapmadan önce diğer ekip üyelerinn konrtol etmesini sağlar.
 GitHub'ın proje yönetimi özellikleri
 Issues: Yazılımdaki hataları (bug), eksiklikleri ve yapılacak görevleri kayıt altına alıp ilgili kişilere atamaya yarar
 .Projects: Görevleri "Yapılacaklar", "Devam Ediyor" ve "Tamamlandı" gibi sütunlarda gösteren takip panosudur
-.
+.t pull origin main komutuyla bilgisayarımdaki dosyaları en son hale eşitledim.
 README.md projenin vitrinidir (kurulum ve temel kullanım bilgilerini içerir); Wiki ise projenin detaylı teknik dokümantasyonunun ve mimari açıklamalarının tutulduğu alandır
 .GitHub Actions: Kod depoya her gönderildiğinde (push) veya PR açıldığında otomatik testlerin çalıştırılmasını, kodun derlenmesini ve hata kontrolü yapılmasını sağlayan otomasyon (CI/CD) aracıdır.
 
@@ -97,7 +137,7 @@ Hızlı adaptasyon (Onboarding): Takıma yeni katılan bir üye, geçmiş commit
 Birimler arası eşgüdüm: Algılama (sensör/kamera/LiDAR), karar verme (planlama) ve kontrol birimleri aynı proje üzerinde farklı dallarda eşzamanlı çalışıp modüllerini tek bir ana yapıda birleştirebilir
 .
 
-Sürüm işaretleme (Tag ve Release): Saha testlerinde sorunsuz çalıştığı doğrulanan yazılım sürümleri v1.0-saha-testi gibi etiketlerle (tag) işaretlenir; böylece araç bilgisayarına her zaman kararlı ve test edilmiş doğru sürüm aktarılır
+Sürüm işaretleme (Tag ve Release):t pull origin main komutuyla bilgisayarımdaki dosyaları en son hale eşitledim. Saha testlerinde sorunsuz çalıştığı doğrulanan yazılım sürümleri v1.0-saha-testi gibi etiketlerle (tag) işaretlenir; böylece araç bilgisayarına her zaman kararlı ve test edilmiş doğru sürüm aktarılır
 . .
 
 f.Dikkat Edilmesi Gerekenler ve .gitignore
