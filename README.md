@@ -55,3 +55,55 @@ Total 3 (delta 0), reused 0 (delta 0), pack-reused 0
 To https://github.com/selimvurlogluu/selim_vuraloglu_YODA_OTONOM_YAZILIM.git
  * [new branch]      main -> main
 branch 'main' set up to track 'origin/main'.
+
+
+# 2.Aşama Takımlar Neden Git ve GitHub Kullanır
+
+
+a.Dosya karmaşasını önler
+versiyon kontrolü olmadıgında projeler kaeışırr.örn:kod_sonhali,kod_final vs.
+değişiklik takibi sağlar Her commit kaydı; hangi satırın, kim tarafından, ne zaman ve hangi gerekçeyle değiştirildiğini kayıt altına alır
+.
+Geri dönüş imkânı sunar.Yeni eklenen bir özellik sistemi bozduğunda, manuel olarak hatalı satırları aramak yerine git revert veya git reset gibi komutlarla çalışan son sürüme saniyeler içinde dönülebilir
+.
+
+b.git ve github farkı
+Git: Bilgisayarınızda yerel (local) olarak çalışan, dosyaların geçmişini ve sürümlerini takip eden dağıtık bir versiyon kontrol sistemidir
+. İnternet bağlantısı olmadan da çalışır.
+
+GitHub: Git ile yönetilen depoları (repository) bulut ortamında barındıran, ekip arkadaşlarının kodlarını birleştirmesini ve yönetmesini sağlayan web tabanlı bir platformdur
+.
+c.ekip çalışmasına katkıları
+
+Her ekip üyesi main dalındaki çalışan kodu bozmadan kendi dalında  bağımsız olarak geliştirme yapar
+.
+Ana koda ekleme yapmadan önce diğer ekip üyelerinn konrtol etmesini sağlar.
+
+
+GitHub'ın proje yönetimi özellikleri
+Issues: Yazılımdaki hataları (bug), eksiklikleri ve yapılacak görevleri kayıt altına alıp ilgili kişilere atamaya yarar
+.Projects: Görevleri "Yapılacaklar", "Devam Ediyor" ve "Tamamlandı" gibi sütunlarda gösteren takip panosudur
+.
+README.md projenin vitrinidir (kurulum ve temel kullanım bilgilerini içerir); Wiki ise projenin detaylı teknik dokümantasyonunun ve mimari açıklamalarının tutulduğu alandır
+.GitHub Actions: Kod depoya her gönderildiğinde (push) veya PR açıldığında otomatik testlerin çalıştırılmasını, kodun derlenmesini ve hata kontrolü yapılmasını sağlayan otomasyon (CI/CD) aracıdır.
+
+d.Kulüp ve Öğrenci Takımları İçin Önemi
+
+Kurumsal hafıza: Öğrenci takımlarında üyeler mezun olup ayrıldığında, kodların kişisel bilgisayarlarda kaybolmasını önler; tüm birikim ortak GitHub organizasyonunda kalır
+.
+
+Hızlı adaptasyon (Onboarding): Takıma yeni katılan bir üye, geçmiş commit mesajlarını, açık Issues kayıtlarını ve README/Wiki dokümanlarını okuyarak projenin nasıl çalıştığını kısa sürede kavrar
+
+Birimler arası eşgüdüm: Algılama (sensör/kamera/LiDAR), karar verme (planlama) ve kontrol birimleri aynı proje üzerinde farklı dallarda eşzamanlı çalışıp modüllerini tek bir ana yapıda birleştirebilir
+.
+
+Sürüm işaretleme (Tag ve Release): Saha testlerinde sorunsuz çalıştığı doğrulanan yazılım sürümleri v1.0-saha-testi gibi etiketlerle (tag) işaretlenir; böylece araç bilgisayarına her zaman kararlı ve test edilmiş doğru sürüm aktarılır
+. .
+
+f.Dikkat Edilmesi Gerekenler ve .gitignore
+
+Büyük dosyalar: Eğitim veri setleri, ROS bag kayıtları veya yapay zekâ model ağırlıkları (.pt, .onnx vb.) repoya eklenmemelidir; aksi halde depo boyutu şişer ve indirme/yükleme işlemleri kilitlenir.
+Gizli bilgiler: API anahtarları, şifreler ve erişim token'ları asla repoya yüklenmemelidir; public (veya sızan) bir repoda bu bilgiler herkesin eline geçebilir.
+Doğrudan main üzerinde çalışmak: Test edilmemiş kodları doğrudan main dalına göndermek tüm takımın çalıştığı ana yapıyı bozar..
+gitignore rolü: Derleme çıktıları (build/, install/, log/), büyük veri dosyaları ve gizli yapılandırma dosyalarının Git tarafından takip edilmesini engelleyerek deponun temiz ve güvenli kalmasını sağlar.
+
