@@ -107,3 +107,39 @@ Gizli bilgiler: API anahtarları, şifreler ve erişim token'ları asla repoya y
 Doğrudan main üzerinde çalışmak: Test edilmemiş kodları doğrudan main dalına göndermek tüm takımın çalıştığı ana yapıyı bozar..
 gitignore rolü: Derleme çıktıları (build/, install/, log/), büyük veri dosyaları ve gizli yapılandırma dosyalarının Git tarafından takip edilmesini engelleyerek deponun temiz ve güvenli kalmasını sağlar.
 
+# 5. Dokümanınızı Repo'ya Yükleme aşaması terminal çıktısı
+
+selim-vuraloglu@selim-vuraloglu-OMEN-Gaming-Laptop-17-db1xxx:~/selim_vuraloglu_YODA_OTONOM_YAZILIM$ git checkout -b odev_2
+Switched to a new branch 'odev_2'
+
+selim-vuraloglu@selim-vuraloglu-OMEN-Gaming-Laptop-17-db1xxx:~/selim_vuraloglu_YODA_OTONOM_YAZILIM$ mkdir odev_2
+
+selim-vuraloglu@selim-vuraloglu-OMEN-Gaming-Laptop-17-db1xxx:~/selim_vuraloglu_YODA_OTONOM_YAZILIM$ touch odev_2/ogrenciNo_odev_2.md
+
+selim-vuraloglu@selim-vuraloglu-OMEN-Gaming-Laptop-17-db1xxx:~/selim_vuraloglu_YODA_OTONOM_YAZILIM$ git add odev_2/
+
+selim-vuraloglu@selim-vuraloglu-OMEN-Gaming-Laptop-17-db1xxx:~/selim_vuraloglu_YODA_OTONOM_YAZILIM$ git commit -m "Ödev2 eklendi"
+[odev_2 2c2d2c3] Ödev2 eklendi
+ 1 file changed, 0 insertions(+), 0 deletions(-)
+ create mode 100644 odev_2/ogrenciNo_odev_2.md
+ 
+selim-vuraloglu@selim-vuraloglu-OMEN-Gaming-Laptop-17-db1xxx:~/selim_vuraloglu_YODA_OTONOM_YAZILIM$ git push -u origin odev_2
+Enumerating objects: 5, done.
+Counting objects: 100% (5/5), done.
+Delta compression using up to 20 threads
+Compressing objects: 100% (2/2), done.
+Writing objects: 100% (4/4), 386 bytes | 386.00 KiB/s, done.
+Total 4 (delta 0), reused 0 (delta 0), pack-reused 0
+remote: 
+remote: Create a pull request for 'odev_2' on GitHub by visiting:
+remote:      https://github.com/selimvurlogluu/selim_vuraloglu_YODA_OTONOM_YAZILIM/pull/new/odev_2
+remote: 
+To https://github.com/selimvurlogluu/selim_vuraloglu_YODA_OTONOM_YAZILIM.git
+ * [new branch]      odev_2 -> odev_2
+branch 'odev_2' set up to track 'origin/odev_2'.
+
+selim-vuraloglu@selim-vuraloglu-OMEN-Gaming-Laptop-17-db1xxx:~/selim_vuraloglu_YODA_OTONOM_YAZILIM$ 
+​
+
+
+
