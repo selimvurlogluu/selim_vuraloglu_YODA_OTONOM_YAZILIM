@@ -1,6 +1,6 @@
-#selim_vuraloglu_YODA_OTONOM_YAZILIM
+# selim_vuraloglu_YODA_OTONOM_YAZILIM
 
-#1.Aşama Terminal Çıktısı
+# 1.Aşama Terminal Çıktısı
 
 selim-vuraloglu@selim-vuraloglu-OMEN-Gaming-Laptop-17-db1xxx:~/selim_vuraloglu_YODA_OTONOM_YAZILIM$ git init
 hint: Using 'master' as the name for the initial branch. This default branch name
