@@ -14,6 +14,7 @@ hint: 'development'. The just-created branch can be renamed via this command:
 hint: 
 hint: 	git branch -m <name>
 Initialized empty Git repository in /home/selim-vuraloglu/selim_vuraloglu_YODA_OTONOM_YAZILIM/.git/
+
 selim-vuraloglu@selim-vuraloglu-OMEN-Gaming-Laptop-17-db1xxx:~/selim_vuraloglu_YODA_OTONOM_YAZILIM$ echo "maksimum_hiz = 15" > makshiz.py
 git status
 git add makshiz.py
@@ -30,13 +31,17 @@ nothing added to commit but untracked files present (use "git add" to track)
 [master (root-commit) 73c5309] makshiz.py dosyasi eklnedi
  1 file changed, 1 insertion(+)
  create mode 100644 makshiz.py
+ 
 selim-vuraloglu@selim-vuraloglu-OMEN-Gaming-Laptop-17-db1xxx:~/selim_vuraloglu_YODA_OTONOM_YAZILIM$ git branch -M main
+
 selim-vuraloglu@selim-vuraloglu-OMEN-Gaming-Laptop-17-db1xxx:~/selim_vuraloglu_YODA_OTONOM_YAZILIM$ git checkout -b branch1
 Switched to a new branch 'branch1'
+
 selim-vuraloglu@selim-vuraloglu-OMEN-Gaming-Laptop-17-db1xxx:~/selim_vuraloglu_YODA_OTONOM_YAZILIM$ git checkout main
 git merge branch1
 Switched to branch 'main'
 Already up to date.
+
 selim-vuraloglu@selim-vuraloglu-OMEN-Gaming-Laptop-17-db1xxx:~/selim_vuraloglu_YODA_OTONOM_YAZILIM$ git log --oneline --graph --all
 * 73c5309 (HEAD -> main, branch1) makshiz.py dosyasi eklnedi
 selim-vuraloglu@selim-vuraloglu-OMEN-Gaming-Laptop-17-db1xxx:~/selim_vuraloglu_YODA_OTONOM_YAZILIM$ git remote -v
